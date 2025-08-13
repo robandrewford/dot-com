@@ -1,0 +1,15 @@
+{
+    "remote.SSH.newWindow": false,
+    "remote.SSH.useExistingConnection": true,
+    "remote.SSH.reuseConnection": true,
+    "remote.SSH.reopenOnConnectionFailure": false,
+    "window.openFoldersInNewWindow": "off",
+    "window.restoreWindows": "none",
+    "window.openFilesInNewWindow": "off",
+    "window.openWithoutArgumentsInNewWindow": "off",
+    "remote.SSH.connectTimeout": 180,
+    "remote.SSH.showLoginTerminal": true,
+    "remote.SSH.maxReconnectionAttempts": 5,
+    "remote.SSH.useLocalServer": true,
+    "remote.SSH.enableRemoteCommand": true
+}

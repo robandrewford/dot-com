@@ -38,15 +38,22 @@ Essential extensions for building websites with React, Tailwind CSS, shadcn/ui c
 
 ## TypeScript & JavaScript
 
-### TypeScript Hero
-- **Extension ID**: `rbbit.typescript-hero`
-- **Purpose**: Auto imports, organize imports, and TypeScript utilities
-- **Essential for**: Large TypeScript projects
+### TypeScript Importer
+- **Extension ID**: `pmneo.tsimporter`
+- **Purpose**: Auto imports for TypeScript files
+- **Essential for**: Automatic import management
 
 ### Auto Import - ES6, TS, JSX, TSX
 - **Extension ID**: `steoates.autoimport`
 - **Purpose**: Automatically imports modules
 - **Essential for**: Faster development workflow
+
+### TypeScript Organize Imports
+- **Extension ID**: `aljazsim.tsconfig-paths-optimizer`
+- **Purpose**: Optimizes and organizes TypeScript imports
+- **Essential for**: Clean import organization
+
+**Note**: VS Code now has excellent built-in TypeScript support including auto-imports and IntelliSense, so many third-party TypeScript extensions are less necessary than before.
 
 ## Code Quality & Formatting
 
@@ -184,6 +191,7 @@ code --install-extension dbaeumer.vscode-eslint
 code --install-extension deque-systems.vscode-axe-linter
 code --install-extension eriklynd.json-tools
 code --install-extension rangav.vscode-thunder-client
+code --install-extension pmneo.tsimporter
 ```
 
 ## shadcn/ui Specific Setup

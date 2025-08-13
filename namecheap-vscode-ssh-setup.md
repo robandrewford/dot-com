@@ -15,20 +15,20 @@ Press `Cmd + Space`, type "Terminal", and press Enter.
 ### 1.2 Generate SSH Key Pair
 Run the following command (replace with your actual email):
 ```bash
-ssh-keygen -t rsa -b 4096 -C "your-email@example.com"
+ssh-keygen -t rsa -b 4096 -C "robandrewford@live.com"
 ```
 
 ### 1.3 Accept Default Location
 When prompted for file location, press Enter:
 ```
-Enter file in which to save the key (/Users/yourusername/.ssh/id_rsa):
+Enter file in which to save the key (/Users/robandrewford/.ssh/id_rsa):
 ```
 
 ### 1.4 Set Passphrase
 Enter a passphrase for security (recommended) or press Enter twice for no passphrase:
 ```
-Enter passphrase (empty for no passphrase):
-Enter same passphrase again:
+Enter passphrase (empty for no passphrase): xhI4@Kv8P3!a
+Enter same passphrase again: xhI4@Kv8P3!a
 ```
 
 ### 1.5 Verify Keys Created
@@ -70,9 +70,9 @@ Click "Import" to add your key.
 ## Step 3: Gather Connection Details
 
 You'll need the following information:
-- **Server**: Your domain name or server IP from Namecheap | robandrewford.com 162.213.255.39
-- **Port**: `21098` (standard for Namecheap shared hosting) | todo
-- **Username**: Your cPanel username | robanrtk
+- **Server**: Your domain name or server IP from Namecheap
+- **Port**: `21098` (standard for Namecheap shared hosting)
+- **Username**: Your cPanel username
 
 ## Step 4: Configure VS Code Remote-SSH
 
@@ -88,9 +88,9 @@ Launch Visual Studio Code.
 ### 4.3 Add Server Configuration
 Add the following configuration to the file:
 ```
-Host namecheap-server
-    HostName your-domain.com
-    User your-cpanel-username
+Host nc-raf-server
+    HostName server146.web-hosting.com
+    User robanrtk
     Port 21098
     IdentityFile ~/.ssh/id_rsa
 ```
